@@ -1,0 +1,31 @@
+name: 游玩建议
+description: 哪一趟让你想再来一次？哪里让你停了下来？
+title: "【建议】"
+body:
+  - type: markdown
+    attributes:
+      value: 感谢来南港。这里的内容会公开显示，请不要留下联系方式、完整存档或其他个人信息。
+  - type: dropdown
+    id: where
+    attributes:
+      label: 想聊哪一部分？
+      options:
+        - 上手和引导
+        - 搜索、战斗和撤离
+        - 剧情、角色或结局
+        - 武器和异能
+        - 灯火街、修缮和收藏
+        - 画面、声音或操作
+        - 其他想法
+  - type: textarea
+    id: story
+    attributes:
+      label: 你遇到了什么？最希望游戏有什么变化？
+      placeholder: 可以从一局的经历说起。什么地方想再玩，什么地方不想继续？
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: 补充信息或截图（选填）
+      description: 版本号、局号、天气和当时的选择都可能有用。发图前请遮住个人信息。
