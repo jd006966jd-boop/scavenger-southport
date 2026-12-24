@@ -13,20 +13,20 @@ body:
         - 中文文案和字体
         - 上手和引导
         - 搜索、战斗和撤离
-        - 剧情、角色或结局
-        - 武器和异能
-        - 灯火街、修缮和收藏
+        - 背包、拖动和端详
+        - 仓库、展柜和入库
+        - 营地、补给和交易
         - 画面、声音或操作
         - 其他想法
   - type: textarea
     id: story
     attributes:
       label: 要是能改一个地方，你想改哪儿？
-      placeholder: 比如哪句提示让你绕了远路、哪把武器值得再加个配件。讲讲你那一局也行。
+      placeholder: 比如哪只抽屉难打开、哪些物品不好摆放，或者哪一趟有意外收获。
     validations:
       required: true
   - type: textarea
     id: more
     attributes:
       label: 补充信息或截图（选填）
-      description: 版本号、局号、天气和当时的选择都可能有用。发图前请遮住个人信息。
+      description: 版本号、出发趟数、天气和当时的选择都可能有用。发图前请遮住个人信息。

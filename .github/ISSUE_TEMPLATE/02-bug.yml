@@ -4,17 +4,17 @@ title: "【问题】"
 body:
   - type: markdown
     attributes:
-      value: 反馈会公开显示。请不要上传完整存档、账户信息和未经遮挡的系统日志。若剧情涉及结局，可以在标题标注「剧透」。
+      value: 反馈会公开显示。请不要上传完整存档、账户信息和未经遮挡的系统日志。若内容涉及失物线索，可以在标题标注「剧透」。
   - type: input
     id: version
     attributes:
       label: 游戏版本和 Windows 版本
-      placeholder: 例如 1.0.1，Windows 11
+      placeholder: 例如 3.6.0，Windows 11
   - type: input
     id: where
     attributes:
-      label: 发生的位置、天气和局号（如有）
-      description: 在南港按 Esc 可查看局号。如果无法启动可跳过。
+      label: 发生的位置、操作对象和出发趟数（如有）
+      description: 例如海风路的蓝外套、Tab 背包或西堤展柜。如果无法启动可跳过。
   - type: textarea
     id: steps
     attributes:
